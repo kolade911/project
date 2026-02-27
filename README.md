@@ -1,0 +1,2 @@
+# project
+Shopping discount calculator
